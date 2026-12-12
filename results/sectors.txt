@@ -1,0 +1,21 @@
+Cumulative effect of a 10% hike after 4 months, pp (baseline model)
+
+   period                sector  effect   low  high
+2010-2026            Core goods    1.45  0.67  2.22
+2010-2026              Services    4.89  3.73  6.06
+2010-2026 Restaurants and cafes    4.67  3.48  5.86
+2010-2021            Core goods   -0.07 -2.29  2.14
+2010-2021              Services    0.75  0.14  1.37
+2010-2021 Restaurants and cafes    0.55 -0.47  1.58
+2022-2026            Core goods    1.85  0.92  2.78
+2022-2026              Services    3.22  0.68  5.77
+2022-2026 Restaurants and cafes    3.90  1.74  6.05
+
+Gap against core goods: same model, dependent variable is the difference
+
+2010-2026  gap_services       3.44  [2.38, 4.51]
+2010-2026  gap_restaurants    3.22  [2.19, 4.25]
+2010-2021  gap_services       0.83  [-1.14, 2.79]
+2010-2021  gap_restaurants    0.62  [-1.18, 2.42]
+2022-2026  gap_services       1.37  [-0.56, 3.30]
+2022-2026  gap_restaurants    2.04  [0.66, 3.43]

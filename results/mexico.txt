@@ -1,0 +1,10 @@
+Mexico, 2008-05 to 2026-11, 223 months
+Cumulative effect of a 10% hike after 4 months, pp
+
+                                 prices  effect   low  high
+                             All prices    0.37 -0.22  0.97
+                                  Goods    0.95  0.09  1.81
+                               Services   -0.19 -0.53  0.15
+                            Restaurants    0.51 -0.05  1.07
+                Restaurants minus goods   -0.44 -1.11  0.22
+All prices, with last month's inflation    0.27 -0.19  0.74
